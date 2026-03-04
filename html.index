@@ -1,1 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>وثيقة تاجر موثوق - سلطان بن نايف السبيعي</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+    <div class="verification-card">
+        <div class="card-header">
+            <div class="trust-logo-top">
+                رائد موثوق
+                <span>Trusted Raed</span>
+            </div>
+            
+            <div class="profile-img-container">
+                <img src="https://via.placeholder.com/150/f8f9fa/cccccc?text=صورة+شخصية" alt="صورة سلطان">
+            </div>
+        </div>
+
+        <div class="card-body">
+            <div class="doc-number">FL-820465137</div>
+            <h1 class="user-name">سلطان بن نايف السبيعي</h1>
+            <p class="job-title">تاجر حراج</p>
+
+            <div class="trust-badge">
+                رائد موثوق
+                <span>Trusted Raed</span>
+            </div>
+
+            <div class="dates-container">
+                <div class="date-box">
+                    <span>أصدرت في:</span>
+                    <strong>2025-10-15</strong>
+                </div>
+                <div class="date-box">
+                    <span>تنتهي في:</span>
+                    <strong>2026-10-15</strong>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
